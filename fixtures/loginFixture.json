@@ -5,6 +5,6 @@
     },
     "invalidUser": {
         "username": "testdata@gmail.com",
-        "password": "kjwkkdejw"
+        "password": "InvalidPassword"
     }
 }
